@@ -1,11 +1,172 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Ayu Ambarwati</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayu Ambarwati | Portfolio Web Developer Pemula</title>
+<meta name="description" content="Portfolio Ayu Ambarwati, mahasiswa yang belajar membangun website semantik, responsif, dan rapi dengan HTML dan CSS.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#hero">Ayu Ambarwati</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-burger">
+      <span class="sr-only">Buka atau tutup menu navigasi</span>
+      <span class="bar bar-top"></span><span class="bar bar-mid"></span><span class="bar bar-bot"></span>
+    </label>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <ul class="nav-list">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Halo, saya Ayu Ambarwati.</h1>
+        <p class="tagline">Mahasiswa Teknik Informatika yang sedang belajar membuat website yang rapi, responsif, dan mudah dipakai.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="img/hero.webp" width="720" height="720" alt="me">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About me</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Latar belakang</h3>
+          <p>Saya mahasiswa Teknik Informatika di Universitas Pasundan, angkatan 2026. Saya mulai belajar web development lewat mata kuliah Internet & Teknologi Web.</p>
+        </article>
+        <article class="card">
+          <h3>Minat</h3>
+          <p>Saya tertarik pada desain antarmuka, tipografi, dan cara membuat halaman web yang nyaman dibaca di HP maupun laptop.</p>
+        </article>
+        <article class="card">
+          <h3>Tujuan</h3>
+          <p>Saya ingin menjadi front-end developer. Untuk itu saya melatih HTML, CSS, dan Git lewat project nyata.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section section-tint">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Struktur halaman</h3>
+          <p>Menulis HTML semantik, tabel, dan form yang aksesibel.</p>
+          <ul class="chips"><li>HTML5</li><li>Semantic tags</li><li>Form</li></ul>
+          <p class="level">Sudah dikuasai</p>
+        </article>
+        <article class="card">
+          <h3>Tampilan dan layout</h3>
+          <p>Mengatur tipografi, warna, box model, Flexbox, dan Grid.</p>
+          <ul class="chips"><li>CSS3</li><li>Flexbox</li><li>Grid</li><li>CSS Variables</li></ul>
+          <p class="level">Sudah dikuasai</p>
+        </article>
+        <article class="card">
+          <h3>Responsif dan animasi</h3>
+          <p>Membuat layout yang menyesuaikan layar serta animasi CSS yang ringan.</p>
+          <ul class="chips"><li>Media query</li><li>Transition</li><li>Keyframes</li></ul>
+          <p class="level">Sedang dipelajari</p>
+        </article>
+        <article class="card">
+          <h3>Kolaborasi dan rilis</h3>
+          <p>Mengelola versi kode dan menerbitkan website secara online.</p>
+          <ul class="chips"><li>Git</li><li>GitHub</li><li>GitHub Pages</li></ul>
+          <p class="level">Sedang dipelajari</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card project">
+          <img src="img/project-1.webp" width="800" height="500" loading="lazy" alt="Mockup halaman landing page dengan bagian hero dan tiga kartu">
+          <div class="project-body">
+            <h3>Portfolio pribadi</h3>
+            <p>Landing page satu halaman yang sedang Anda lihat, dibuat dengan HTML dan CSS tanpa framework.</p>
+            <a class="project-link" href="https://github.com/USERNAME/itw2026_project1_NIM" target="_blank" rel="noopener noreferrer">Lihat repository</a>
+          </div>
+        </article>
+        <article class="card project">
+          <img src="img/project-2.webp" width="800" height="500" loading="lazy" alt="Mockup tata letak kotak-kotak yang disusun dengan Grid">
+          <div class="project-body">
+            <h3>Latihan layout Flexbox dan Grid</h3>
+            <p>Latihan menyusun kartu, galeri, dan navigasi dengan Flexbox dan Grid.</p>
+            <a class="project-link" href="https://github.com/ayounly/itw2026_project1_263040076" target="_blank" rel="noopener noreferrer">Lihat repository</a>
+          </div>
+        </article>
+        <article class="card project">
+          <img src="img/project-3.webp" width="800" height="500" loading="lazy" alt="Mockup satu halaman yang tampil di layar desktop dan HP">
+          <div class="project-body">
+            <h3>Studi kasus halaman responsif</h3>
+            <p>Studi kasus mengubah halaman desktop agar nyaman dibuka di tablet dan HP.</p>
+            <a class="project-link" href="https://USERNAME.github.io/NAMA-REPO-STUDI-KASUS/" target="_blank" rel="noopener noreferrer">Buka halaman</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-tint">
+    <div class="container contact-inner">
+      <div>
+        <h2>Contact</h2>
+        <p>Punya pertanyaan, ide kolaborasi, atau masukan untuk halaman ini? Kirim pesan lewat form atau hubungi saya di bawah.</p>
+        <ul class="social">
+          <li><a href="mailto:ayuambarwati0429@gmail.com"><img src="img/icons/mail.svg" width="24" height="24" alt="">EMAIL</a></li>
+          <li><a href="https://github.com/ayounly" target="_blank" rel="noopener noreferrer"><img src="img/icons/github.svg" width="24" height="24" alt="">GITHUB</a></li>
+          <li><a href="https://www.linkedin.com/in/ayu-ambarwati-5842b1429?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><img src="img/icons/linkedin.svg" width="24" height="24" alt="">LINKEDIN</a></li>
+          <li><a href="https://www.instagram.com/aambar29?avpt=MWg2Zzc5ZDh3a2Z4bg==" target="_blank" rel="noopener noreferrer"><img src="img/icons/instagram.svg" width="24" height="24" alt="">INSTAGRAM</a></li>
+        </ul>
+      </div>
+      <form class="form" action="mailto:emailkamu@email.com" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="telepon">Nomor telepon (opsional)</label>
+          <input type="tel" id="telepon" name="telepon" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="5" required autocomplete="off"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Kirim pesan</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Ayu Ambarwati. Dibuat dengan HTML dan CSS.</p>
+  </div>
+</footer>
 </body>
 </html>
