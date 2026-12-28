@@ -112,7 +112,10 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 }
 
 .nav-burger {
-    display:grid;gap:5px;padding:12px;cursor:pointer
+    display:grid;
+    gap:5px;
+    padding:12px;
+    cursor:pointer
 }
 
 .bar {
@@ -228,7 +231,9 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 
 /* Tombol */
 .btn {
-    display:inline-block;padding:.75rem 1.4rem;border:2px solid var(--ink);border-radius:var(--radius);font:700 1rem var(--font-body);text-decoration:none;cursor:pointer;
+    display:inline-block;padding:.75rem 1.4rem;border:2px solid var(--ink);border-radius:var(--radius);
+    font:700 1rem var(--font-body);text-decoration:none;
+    cursor:pointer;
     transition:transform var(--t),background var(--t),color var(--t)
 }
 
