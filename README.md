@@ -7,17 +7,7 @@
 
 ## Deskripsi
 
-Website portfolio pribadi berbentuk single page (landing page) yang memperkenalkan saya, Ayu Ambarwati. Isinya ada lima section: Hero, About, Skills, Projects (3 karya nyata), dan Contact (form kontak plus email dan media sosial).
-
-Website ini dibuat hanya dengan HTML dan CSS tanpa framework dan tanpa JavaScript. Fitur utamanya:
-
-- HTML semantik (header, nav, main, section, article, footer) dengan satu h1 dan heading berurutan
-- Navigasi sticky dengan link anchor ke tiap section
-- Menu hamburger di layar kecil yang dibuat murni dengan CSS (checkbox dan selector :checked) lengkap dengan transisi
-- Layout responsif mobile-first untuk 360px, 768px, dan 1280px, memakai Flexbox dan Grid
-- Fluid typography dengan clamp()
-- Animasi @keyframes masuk di bagian hero dan transisi hover pada link, tombol, dan kartu
-- Form kontak dengan label terhubung, type input yang sesuai, required, dan autocomplete
+Website portfolio pribadi berbentuk single page (landing page) yang memperkenalkan saya, Ayu Ambarwati. Isinya lima section, yaitu Hero, About, Skills, Projects, dan Contact. Website dibuat hanya dengan HTML dan CSS, tanpa framework dan tanpa JavaScript.
 
 ## Desain
 
@@ -41,11 +31,17 @@ Font :
 ## Kredit Aset
 
 Font: Bricolage Grotesque dan Public Sans via Google Fonts (SIL Open Font License)
+Ikon: Lucide (lisensi ISC), berupa file SVG di folder img/icons/
 
 ## AI Log
 
-| Tanggal | Tool | Untuk apa | Yang saya ambil |
-| ------- | ---- | --------- | --------------- |
-|         |      |           |                 |
+| Tanggal     | Tools  | Untuk apa        | Yang saya ambil                                               |
+| ----------- | ------ | ---------------- | ------------------------------------------------------------- |
+| 21 Des 2026 | Claude | Saran font       | Bricolage Grotesque dan Public Sans                           |
+| 20 Des 2026 | Claude | Saran warna      | Palet biru kobalt, kuning, dan biru gelap kehitaman           |
+| 29 Des 2026 | Claude | membuat SVG      | File SVG ikon (mail, github, linkedin, instagram) dan favicon |
+| 29 Des 2026 | Claude | merapikan README | Susunan dan koreksian isi README                              |
 
 ## Bonus yang diklaim
+
+-
