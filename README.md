@@ -3,7 +3,7 @@
 - Nama : Ayu Ambarwati
 - NIM : 263040076
 - Kelas : B
-- Live : https://github.com/ayounly/itw2026_project1_263040076
+- Live : https://ayounly.github.io/itw2026_project1_263040076/
 
 ## Deskripsi
 
