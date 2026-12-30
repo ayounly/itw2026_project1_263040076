@@ -43,12 +43,14 @@ h1,h2,h3 {
 }
 
 h1 {
-    font-size:clamp(2.4rem,8vw,4.5rem);font-weight:800;
+    font-size:clamp(2.4rem,8vw,4.5rem);
+    font-weight:800;
     letter-spacing:-.02em
 }
 
 h2 {
-    font-size:clamp(1.8rem,5vw,2.75rem);margin-bottom:1.75rem
+    font-size:clamp(1.8rem,5vw,2.75rem);
+    margin-bottom:1.75rem
 }
 
 h2::after {
@@ -73,16 +75,19 @@ a {
 }
 
 a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.nav-toggle:focus-visible+.nav-burger {
-    outline:3px solid var(--accent);outline-offset:3px
+    outline:3px solid var(--accent);
+    outline-offset:3px
 }
 
 .container {
-    width:min(100% - 2rem,1100px);margin-inline:auto
+    width:min(100% - 2rem,1100px);
+    margin-inline:auto
 }
 
 .sr-only {position:absolute;
     width:1px;
-    height:1px;overflow:hidden;
+    height:1px;
+    overflow:hidden;
     clip:rect(0 0 0 0);
     white-space:nowrap
 }
@@ -98,7 +103,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 
 .header-inner {
     display:flex;
-    align-items:center;justify-content:space-between;
+    align-items:center;
+    justify-content:space-between;
     height:var(--header-h)
 }
 
@@ -109,7 +115,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 }
 
 .nav-toggle {
-    position:absolute;opacity:0;pointer-events:none
+    position:absolute;opacity:0;
+    pointer-events:none
 }
 
 .nav-burger {
@@ -145,7 +152,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
     top:100%;
     left:0;
     right:0;
-    background:var(--paper);border-bottom:2px solid var(--ink);
+    background:var(--paper);
+    border-bottom:2px solid var(--ink);
     opacity:0;
     visibility:hidden;
     transform:translateY(-10px);
@@ -171,7 +179,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
     display:block;
     padding:.7rem 1rem;
     border-radius:var(--radius);
-    color:var(--ink);font-weight:500;
+    color:var(--ink);
+    font-weight:500;
     text-decoration:none;
     transition:background var(--t),color var(--t)
 }
@@ -183,11 +192,13 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 /* Hero */
 .hero {
     padding:clamp(2.5rem,8vw,6rem) 0;border-bottom:2px solid var(--ink);
-    background-image:linear-gradient(rgba(15,23,42,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.06) 1px,transparent 1px);background-size:40px 40px
+    background-image:linear-gradient(rgba(15,23,42,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.06) 1px,transparent 1px);
+    background-size:40px 40px
 }
 
 .hero-inner {
-    display:grid;gap:2.5rem;align-items:center
+    display:grid;gap:2.5rem;
+    align-items:center
 }
 
 .tagline{
@@ -232,12 +243,15 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 
 @keyframes rise{from{
     opacity:0;
-    transform:translateY(24px)}to{opacity:1;transform:none}
+    transform:translateY(24px)}to{opacity:1;
+        transform:none}
 }
 
 /* Tombol */
 .btn {
-    display:inline-block;padding:.75rem 1.4rem;border:2px solid var(--ink);
+    display:inline-block;
+    padding:.75rem 1.4rem;
+    border:2px solid var(--ink);
     border-radius:var(--radius);
     font:700 1rem var(--font-body);
     text-decoration:none;
@@ -301,18 +315,23 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 
 .chips {
     list-style:none;margin:0 0 1rem;
-    padding:0;display:flex;
+    padding:0;
+    display:flex;
     flex-wrap:wrap;
     gap:.5rem
 }
 .chips li {
     background:var(--hl);
-    color:var(--ink);padding:.15rem .7rem;border:1.5px solid var(--ink);border-radius:var(--radius);
+    color:var(--ink);
+    padding:.15rem .7rem;
+    border:1.5px solid var(--ink);
+    border-radius:var(--radius);
     font-size:.875rem;font-weight:500
 }
 
 .card .level {
-    margin:0;font-weight:700;
+    margin:0;
+    font-weight:700;
     color:var(--accent-dark)
 }
 
@@ -356,7 +375,9 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,.n
 
 .social {
     list-style:none;
-    margin:1.5rem 0 0;padding:0;display:grid;
+    margin:1.5rem 0 0;
+    padding:0;
+    display:grid;
     gap:.5rem
 }
 
@@ -399,7 +420,10 @@ input,textarea {
     width:100%;font:inherit;
     color:var(--ink);
     padding:.7rem .9rem;
-    border:2px solid var(--ink);border-radius:var(--radius);background:var(--paper);transition:background var(--t),box-shadow var(--t)
+    border:2px solid var(--ink);
+    border-radius:var(--radius);
+    background:var(--paper);
+    transition:background var(--t),box-shadow var(--t)
 }
 
 input:focus,textarea:focus {
@@ -417,7 +441,10 @@ textarea {
 
 /* Footer */
 .site-footer {
-    background:var(--ink);color:#e2e8f0;padding:2rem 0;font-size:.9rem
+    background:var(--ink);
+    color:#e2e8f0;
+    padding:2rem 0;
+    font-size:.9rem
 }
 
 .site-footer p {
