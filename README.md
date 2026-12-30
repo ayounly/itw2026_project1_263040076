@@ -32,6 +32,8 @@ Font :
 
 Font: Bricolage Grotesque dan Public Sans via Google Fonts (SIL Open Font License)
 Ikon: Lucide (lisensi ISC), berupa file SVG di folder img/icons/
+Foto hero: dokumentasi pribadi
+Gambar project: tangkapan layar dari studi kasus saya sendiri.
 
 ## AI Log
 
